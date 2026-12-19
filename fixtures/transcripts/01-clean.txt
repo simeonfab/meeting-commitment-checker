@@ -1,0 +1,21 @@
+Weekly Product Sync, Monday
+Attendees are Sarah, Tom, Priya and Dev.
+
+Sarah: Right, let us keep this tight. Three things to cover: the budget, the launch page, and the pricing review.
+Sarah: First, the budget. I will send the revised budget to the board by Friday.
+Tom: Good. Do you need numbers from me?
+Sarah: Yes. Tom, can you send me the Q3 spend figures before Thursday?
+Tom: Sure, I will get you the Q3 spend figures by Wednesday end of day.
+Priya: On the launch page, the copy is close but the hero section needs work.
+Sarah: Priya, will you own the launch page copy?
+Priya: Yes, I will finish the launch page copy by next Tuesday.
+Dev: I can wire the page up once the copy lands.
+Sarah: Dev, please deploy the launch page to staging once Priya hands over the copy.
+Dev: Agreed, I will deploy the launch page to staging after the copy is ready.
+Sarah: Last item, pricing. We decided last week to hold pricing flat for now.
+Tom: Then there is nothing to action there today.
+Priya: One more thing, the analytics dashboard is broken on mobile.
+Dev: I will look into the analytics dashboard mobile bug this week.
+Sarah: Thanks everyone. That is decisions made and owners clear.
+Tom: Nice, short meeting for once.
+Sarah: Let us wrap.

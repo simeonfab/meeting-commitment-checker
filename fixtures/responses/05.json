@@ -1,0 +1,62 @@
+{
+  "_note": "Illustrative fixture response for dry-run eval. Not live model output. Do not treat metrics computed from this as live-verified.",
+  "speakers": ["Grace", "Hugo", "Ivy", "Karl"],
+  "whatChanged": [
+    "Release notes moved from Hugo to Karl and are now due Thursday.",
+    "Manual QA pass was cancelled.",
+    "Website changelog was skipped this release.",
+    "Hugo now owns the customer announcement email."
+  ],
+  "commitments": [
+    {
+      "action": "Write the release notes",
+      "owner": "Karl",
+      "deadline": "by Thursday",
+      "evidence": "Karl: Fine, I will write the release notes by Thursday.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Run the full regression suite",
+      "owner": "Ivy",
+      "deadline": "by Friday",
+      "evidence": "Ivy: I will run the full regression suite by Friday.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Prepare the customer announcement email",
+      "owner": "Hugo",
+      "deadline": "by Friday",
+      "evidence": "Hugo: Okay, I will prepare the customer announcement email by Friday.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Tag the release in Git",
+      "owner": "Ivy",
+      "deadline": "Unknown",
+      "evidence": "Ivy: I will tag the release in Git after regression passes.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    }
+  ],
+  "needsReview": [],
+  "excluded": [
+    {
+      "statement": "Hugo: Sure, I will write the release notes by Wednesday.",
+      "classification": "Superseded",
+      "reason": "Release notes reassigned from Hugo to Karl and moved to Thursday."
+    },
+    {
+      "statement": "Grace: No, we are dropping the manual QA pass, the automated suite covers it now.",
+      "classification": "Cancelled",
+      "reason": "Manual QA pass dropped, automated suite covers it."
+    },
+    {
+      "statement": "Grace: We decided to skip the website changelog this release.",
+      "classification": "Cancelled",
+      "reason": "Website changelog skipped this release."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "_status": "PROVISIONAL, awaiting human review",
+  "transcript": "05-conflicting.txt",
+  "note": "Release notes were reassigned from Hugo to Karl and the deadline changed to Thursday, so only Karl's final version is a commitment. The manual QA pass and the website changelog were cancelled and are not commitments.",
+  "commitments": [
+    {
+      "action": "Write the release notes",
+      "owner": "Karl",
+      "deadline": "by Thursday",
+      "evidence": "I will write the release notes by Thursday"
+    },
+    {
+      "action": "Run the full regression suite",
+      "owner": "Ivy",
+      "deadline": "by Friday",
+      "evidence": "run the full regression suite by Friday"
+    },
+    {
+      "action": "Prepare the customer announcement email",
+      "owner": "Hugo",
+      "deadline": "by Friday",
+      "evidence": "prepare the customer announcement email by Friday"
+    },
+    {
+      "action": "Tag the release in Git",
+      "owner": "Ivy",
+      "deadline": "Unknown",
+      "evidence": "tag the release in Git after regression passes"
+    }
+  ]
+}

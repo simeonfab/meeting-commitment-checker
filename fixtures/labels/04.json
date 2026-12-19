@@ -1,0 +1,13 @@
+{
+  "_status": "PROVISIONAL, awaiting human review",
+  "transcript": "04-ambiguous.txt",
+  "note": "Only one real commitment. Everything else is a suggestion or possibility with no agreed owner or next step, and must not be promoted to a commitment.",
+  "commitments": [
+    {
+      "action": "Write up the ideas and circulate them",
+      "owner": "Nadia",
+      "deadline": "by Friday",
+      "evidence": "write up these ideas and circulate them by Friday"
+    }
+  ]
+}

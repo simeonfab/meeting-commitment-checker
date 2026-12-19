@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+/*
+  Design tokens from the engineering handoff.
+  Page background #f4f3ef, card white with border #e4e2da, ink #1b1b18,
+  secondary text #5c5c54, muted #8a8a80, primary button #1f5fa8.
+*/
+:root {
+  --bg: #f4f3ef;
+  --card: #ffffff;
+  --card-border: #e4e2da;
+  --ink: #1b1b18;
+  --secondary: #5c5c54;
+  --muted: #8a8a80;
+  --primary: #1f5fa8;
+
+  /* Evidence strength badge tokens */
+  --explicit-bg: #eaf1fa;
+  --explicit-text: #1f5fa8;
+  --implied-bg: #fbf1e6;
+  --implied-text: #b45309;
+  --confirmed-bg: #1b1b18;
+  --confirmed-text: #ffffff;
+
+  /* Mine card tokens */
+  --mine-bg: #fbf8f1;
+
+  --font-heading: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-card-border: var(--card-border);
+  --color-ink: var(--ink);
+  --color-secondary: var(--secondary);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --font-heading: var(--font-heading);
+  --font-body: var(--font-body);
+  --font-mono: var(--font-mono);
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Visible focus ring for keyboard users on every interactive control. */
+:where(button, a, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}

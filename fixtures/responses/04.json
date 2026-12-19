@@ -1,0 +1,51 @@
+{
+  "_note": "Illustrative fixture response for dry-run eval. Not live model output. Do not treat metrics computed from this as live-verified.",
+  "speakers": ["Nadia", "Oscar", "Ruth", "Sam"],
+  "whatChanged": [
+    "Nothing was locked; ideas will be prioritised next week."
+  ],
+  "commitments": [
+    {
+      "action": "Write up the ideas and circulate them",
+      "owner": "Nadia",
+      "deadline": "by Friday",
+      "evidence": "Nadia: One thing I will actually own: I will write up these ideas and circulate them by Friday.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    }
+  ],
+  "needsReview": [
+    {
+      "possibleAction": "Move the newsletter to a weekly cadence",
+      "evidence": "Oscar: Maybe we should look at moving the newsletter to a weekly cadence.",
+      "note": "A suggestion floated, not agreed and not owned."
+    },
+    {
+      "possibleAction": "Ask Legal about the new data clause",
+      "evidence": "Nadia: We could also ask Legal about the new data clause at some point.",
+      "note": "A possibility with no owner and no agreement to act."
+    },
+    {
+      "possibleAction": "Audit the old landing pages",
+      "evidence": "Sam: I feel like someone should probably audit the old landing pages.",
+      "note": "Uses probably and someone, no owner and no commitment."
+    }
+  ],
+  "excluded": [
+    {
+      "statement": "Oscar: Perhaps we redesign the pricing page, though that is a big lift.",
+      "classification": "Idea or suggestion",
+      "reason": "Floated as an idea, no decision."
+    },
+    {
+      "statement": "Ruth: What if we ran a small pilot with ten customers first.",
+      "classification": "Idea or suggestion",
+      "reason": "A what-if question, no decision."
+    },
+    {
+      "statement": "Sam: I might take a look at the analytics if I get time, no promises.",
+      "classification": "Idea or suggestion",
+      "reason": "Explicitly no promise, not a commitment."
+    }
+  ]
+}

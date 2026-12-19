@@ -1,0 +1,50 @@
+{
+  "_note": "Illustrative fixture response for dry-run eval. Not live model output. Do not treat metrics computed from this as live-verified.",
+  "speakers": ["Mia", "Jon", "Ben", "Priya"],
+  "whatChanged": [
+    "The login lockout issue was parked with no owner.",
+    "Field mapping needs client sign off before the data import."
+  ],
+  "commitments": [
+    {
+      "action": "Prepare the import template and share it",
+      "owner": "Priya",
+      "deadline": "by Friday",
+      "evidence": "Priya: back to the data import, I will prepare the import template and share it by Friday",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Confirm the field mapping with the client",
+      "owner": "Ben",
+      "deadline": "this week",
+      "evidence": "Ben: yeah I will confirm the field mapping with the client, not sure when, I will try this week",
+      "evidenceStrength": "strongly_implied",
+      "relevance": "unknown"
+    }
+  ],
+  "needsReview": [
+    {
+      "possibleAction": "Chase support about the client login lockout",
+      "evidence": "Ben: that is separate, someone needs to chase support about it",
+      "note": "No one agreed to own chasing support."
+    },
+    {
+      "possibleAction": "Schedule a training session before go live",
+      "evidence": "Priya: we should probably schedule training before go live",
+      "note": "Agreed in principle but no owner was assigned."
+    }
+  ],
+  "excluded": [
+    {
+      "statement": "Mia: last thing, the contract renewal, that sits with legal, nothing for us",
+      "classification": "Information",
+      "reason": "Owned by legal, no action for this team."
+    },
+    {
+      "statement": "Mia: okay that is a problem to look at, not for today",
+      "classification": "Problem statement",
+      "reason": "Reporting bug on Safari, parked for later."
+    }
+  ]
+}

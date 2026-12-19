@@ -1,0 +1,22 @@
+Strategy Brainstorm
+In the room are Nadia, Oscar, Ruth and Sam.
+
+Nadia: This is a loose session, throw ideas out, nothing is locked.
+Oscar: Maybe we should look at moving the newsletter to a weekly cadence.
+Ruth: Could be worth exploring. It might lift engagement.
+Nadia: We could also ask Legal about the new data clause at some point.
+Sam: I feel like someone should probably audit the old landing pages.
+Oscar: Perhaps we redesign the pricing page, though that is a big lift.
+Ruth: What if we ran a small pilot with ten customers first.
+Nadia: All good thoughts. Let us not commit to anything yet.
+Sam: I might take a look at the analytics if I get time, no promises.
+Oscar: We should think about hiring a second designer eventually.
+Ruth: It would be nice to have better onboarding emails.
+Nadia: Agreed these are worth considering.
+Sam: Should we maybe move the all hands to Thursdays.
+Oscar: Possibly, let us not decide today.
+Nadia: One thing I will actually own: I will write up these ideas and circulate them by Friday.
+Ruth: That is helpful, thank you Nadia.
+Nadia: Everything else stays as a maybe until we prioritise next week.
+Sam: Sounds right.
+Nadia: Good session, let us stop there.

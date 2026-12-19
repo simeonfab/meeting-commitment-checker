@@ -1,0 +1,21 @@
+Engineering Standup, recorded
+Present are Amina, Carlos, Lena and Raj.
+
+[00:03] Amina: Morning all. Quick round. Carlos, where are we on the payments migration?
+[00:12] Carlos: Backend is done. I will migrate the staging database tonight.
+[00:29] Amina: Great. Anything blocking you?
+[00:33] Carlos: No, I have what I need.
+[00:41] Lena: I hit a snag on the search index. It is slower than expected.
+[00:55] Amina: How slow?
+[01:02] Lena: Around two seconds on large accounts.
+[01:10] Raj: That is the tokeniser. I saw the same thing last month.
+[01:18] Amina: Raj, can you pair with Lena on the search index this afternoon?
+[01:24] Raj: Yes, I will pair with Lena on the search index after lunch.
+[01:37] Amina: Lena, once that is unblocked, please raise the pull request by Thursday.
+[01:45] Lena: Understood, I will open the search PR by Thursday.
+[02:03] Amina: On the mobile release, marketing wants a date.
+[02:11] Carlos: We should not commit to a date until the payments work is verified.
+[02:20] Amina: Fair. We hold the mobile date for now.
+[02:31] Raj: I updated the on-call rota, everyone check your slots.
+[02:39] Amina: Noted. I will send the sprint summary to the wider team by end of day.
+[02:50] Amina: That is us. Thanks.

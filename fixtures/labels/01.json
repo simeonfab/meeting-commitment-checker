@@ -1,0 +1,36 @@
+{
+  "_status": "PROVISIONAL, awaiting human review",
+  "transcript": "01-clean.txt",
+  "commitments": [
+    {
+      "action": "Send the revised budget to the board",
+      "owner": "Sarah",
+      "deadline": "by Friday",
+      "evidence": "send the revised budget to the board by Friday"
+    },
+    {
+      "action": "Send the Q3 spend figures to Sarah",
+      "owner": "Tom",
+      "deadline": "by Wednesday end of day",
+      "evidence": "get you the Q3 spend figures by Wednesday"
+    },
+    {
+      "action": "Finish the launch page copy",
+      "owner": "Priya",
+      "deadline": "by next Tuesday",
+      "evidence": "finish the launch page copy by next Tuesday"
+    },
+    {
+      "action": "Deploy the launch page to staging",
+      "owner": "Dev",
+      "deadline": "Unknown",
+      "evidence": "deploy the launch page to staging after the copy"
+    },
+    {
+      "action": "Look into the analytics dashboard mobile bug",
+      "owner": "Dev",
+      "deadline": "this week",
+      "evidence": "look into the analytics dashboard mobile bug this week"
+    }
+  ]
+}

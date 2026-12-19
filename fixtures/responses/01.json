@@ -1,0 +1,58 @@
+{
+  "_note": "Illustrative fixture response for dry-run eval. Not live model output. Do not treat metrics computed from this as live-verified.",
+  "speakers": ["Sarah", "Tom", "Priya", "Dev"],
+  "whatChanged": [
+    "Pricing will be held flat for now.",
+    "Budget, launch page copy, staging deploy and the analytics bug all have owners."
+  ],
+  "commitments": [
+    {
+      "action": "Send the revised budget to the board",
+      "owner": "Sarah",
+      "deadline": "by Friday",
+      "evidence": "Sarah: First, the budget. I will send the revised budget to the board by Friday.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Send the Q3 spend figures to Sarah",
+      "owner": "Tom",
+      "deadline": "by Wednesday end of day",
+      "evidence": "Tom: Sure, I will get you the Q3 spend figures by Wednesday end of day.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Finish the launch page copy",
+      "owner": "Priya",
+      "deadline": "by next Tuesday",
+      "evidence": "Priya: Yes, I will finish the launch page copy by next Tuesday.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Deploy the launch page to staging",
+      "owner": "Dev",
+      "deadline": "Unknown",
+      "evidence": "Dev: Agreed, I will deploy the launch page to staging after the copy is ready.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Look into the analytics dashboard mobile bug",
+      "owner": "Dev",
+      "deadline": "this week",
+      "evidence": "Dev: I will look into the analytics dashboard mobile bug this week.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    }
+  ],
+  "needsReview": [],
+  "excluded": [
+    {
+      "statement": "Sarah: Last item, pricing. We decided last week to hold pricing flat for now.",
+      "classification": "Information",
+      "reason": "A decision to hold pricing, no new action."
+    }
+  ]
+}

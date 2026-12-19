@@ -1,0 +1,18 @@
+{
+  "_status": "PROVISIONAL, awaiting human review",
+  "transcript": "03-messy.txt",
+  "commitments": [
+    {
+      "action": "Prepare the import template and share it",
+      "owner": "Priya",
+      "deadline": "by Friday",
+      "evidence": "prepare the import template and share it by Friday"
+    },
+    {
+      "action": "Confirm the field mapping with the client",
+      "owner": "Ben",
+      "deadline": "this week",
+      "evidence": "confirm the field mapping with the client"
+    }
+  ]
+}

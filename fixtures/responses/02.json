@@ -1,0 +1,56 @@
+{
+  "_note": "Illustrative fixture response for dry-run eval. Not live model output. Do not treat metrics computed from this as live-verified.",
+  "speakers": ["Amina", "Carlos", "Lena", "Raj"],
+  "whatChanged": [
+    "Mobile release date held until the payments work is verified.",
+    "On-call rota was updated."
+  ],
+  "commitments": [
+    {
+      "action": "Migrate the staging database",
+      "owner": "Carlos",
+      "deadline": "tonight",
+      "evidence": "[00:12] Carlos: Backend is done. I will migrate the staging database tonight.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Pair with Lena on the search index",
+      "owner": "Raj",
+      "deadline": "after lunch",
+      "evidence": "[01:24] Raj: Yes, I will pair with Lena on the search index after lunch.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Open the search pull request",
+      "owner": "Lena",
+      "deadline": "by Thursday",
+      "evidence": "[01:45] Lena: Understood, I will open the search PR by Thursday.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    },
+    {
+      "action": "Send the sprint summary to the wider team",
+      "owner": "Amina",
+      "deadline": "by end of day",
+      "evidence": "[02:39] Amina: Noted. I will send the sprint summary to the wider team by end of day.",
+      "evidenceStrength": "explicit",
+      "relevance": "unknown"
+    }
+  ],
+  "needsReview": [
+    {
+      "possibleAction": "Everyone checks their on-call rota slots",
+      "evidence": "[02:31] Raj: I updated the on-call rota, everyone check your slots.",
+      "note": "A general ask to the group with no single named owner."
+    }
+  ],
+  "excluded": [
+    {
+      "statement": "[02:20] Amina: Fair. We hold the mobile date for now.",
+      "classification": "Information",
+      "reason": "A decision to hold the mobile date, no action."
+    }
+  ]
+}

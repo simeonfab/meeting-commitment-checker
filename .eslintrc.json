@@ -1,0 +1,7 @@
+{
+  "extends": "next/core-web-vitals",
+  "ignorePatterns": ["eval-results/", "data/", "fixtures/responses/"],
+  "rules": {
+    "@next/next/no-page-custom-font": "off"
+  }
+}

@@ -1,0 +1,28 @@
+Client Kickoff, messy notes
+Present are Mia, Jon, Priya and Ben, plus a client rep who spoke rarely.
+
+Mia: Okay so the big thing is the data import, we said last time that
+Jon: sorry, before that, did we ever sort the login issue?
+Mia: which login issue
+Jon: the one where the client team gets locked out
+Ben: that is separate, someone needs to chase support about it
+Mia: right, can someone own that
+Jon: I mean I can look but I am slammed this week
+Mia: let us park the login thing for now
+Priya: back to the data import, I will prepare the import template and share it by Friday
+Mia: perfect, thank you Priya
+Ben: do we need the client to sign off the field mapping first
+Priya: good point, we do
+Mia: Ben can you confirm the field mapping with the client
+Ben: yeah I will confirm the field mapping with the client, not sure when, I will try this week
+Jon: we also talked about a training session at some point
+Mia: yes but nobody has scheduled it
+Priya: we should probably schedule training before go live
+Mia: agreed in principle, no owner yet
+Ben: the reporting module is buggy by the way
+Jon: is it though, I could not reproduce it
+Ben: it happens on Safari
+Mia: okay that is a problem to look at, not for today
+Mia: last thing, the contract renewal, that sits with legal, nothing for us
+Mia: right I have to jump, thanks all
+Priya: bye

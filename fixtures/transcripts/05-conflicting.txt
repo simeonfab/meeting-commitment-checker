@@ -1,0 +1,24 @@
+Release Planning, revised twice
+Attending are Grace, Hugo, Ivy and Karl.
+
+Grace: Let us lock the release tasks. Hugo, you will write the release notes.
+Hugo: Sure, I will write the release notes by Wednesday.
+Ivy: Actually Hugo is out Wednesday. Karl, can you take the release notes instead.
+Karl: Fine, I will write the release notes by Thursday.
+Grace: Good, so the release notes move from Hugo to Karl.
+Grace: Ivy, you will run the regression suite before release.
+Ivy: I will run the full regression suite by Friday.
+Hugo: Do we still need the manual QA pass we discussed.
+Grace: No, we are dropping the manual QA pass, the automated suite covers it now.
+Ivy: So my manual QA task is cancelled, good.
+Grace: Correct. Also the deadline for the notes changed, Karl said Thursday not Wednesday.
+Karl: Yes, Thursday is my date for the release notes.
+Grace: Hugo, instead you will prepare the customer email.
+Hugo: Okay, I will prepare the customer announcement email by Friday.
+Ivy: What about the changelog on the website.
+Grace: We decided to skip the website changelog this release.
+Karl: Noted, no changelog then.
+Grace: Last, Ivy will also tag the release in Git once regression passes.
+Ivy: I will tag the release in Git after regression passes.
+Grace: That is the plan. Owners are clear.
+Hugo: Thanks Grace.

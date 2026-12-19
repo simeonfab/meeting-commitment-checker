@@ -1,0 +1,30 @@
+{
+  "_status": "PROVISIONAL, awaiting human review",
+  "transcript": "02-standup.txt",
+  "commitments": [
+    {
+      "action": "Migrate the staging database",
+      "owner": "Carlos",
+      "deadline": "tonight",
+      "evidence": "migrate the staging database tonight"
+    },
+    {
+      "action": "Pair with Lena on the search index",
+      "owner": "Raj",
+      "deadline": "after lunch",
+      "evidence": "pair with Lena on the search index after lunch"
+    },
+    {
+      "action": "Open the search pull request",
+      "owner": "Lena",
+      "deadline": "by Thursday",
+      "evidence": "open the search PR by Thursday"
+    },
+    {
+      "action": "Send the sprint summary to the wider team",
+      "owner": "Amina",
+      "deadline": "by end of day",
+      "evidence": "send the sprint summary to the wider team by end of day"
+    }
+  ]
+}
