@@ -4,6 +4,8 @@ Paste a meeting transcript. Get back what changed, who committed to what, and wh
 
 Every commitment carries a word-for-word quote from the transcript as evidence. The app never invents an owner or a deadline. If the transcript doesn't say it, the result doesn't either.
 
+I wrote about what these checks catch and what they miss in [Grounding: why a real quote doesn't stop AI hallucinations](https://simeonfab.com/writing/grounding/).
+
 ## What you see
 
 | Section | Meaning |
